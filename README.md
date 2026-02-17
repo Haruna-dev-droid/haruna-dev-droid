@@ -53,7 +53,8 @@ Currently working on advanced React patterns and full-stack integration.
 ---
 
 ### ⚡ Fun Fact
-I can spend hours perfecting a layout pixel by pixel — but I always find a cleaner way in the end. 😅
+I can ship layouts that feeds your taste pixel by pixel — I always find a cleaner and better way to deliver!. 
+Now Hire Me!😅
 
 
 
