@@ -1,7 +1,7 @@
 ## Hi there 👋
 Haruna right here!
 
-🎨 **Front-End Developer | UI/UX Enthusiast | React Builder**
+🎨 **Front-End Developer | UI/UX Designer | React Builder**
 
 I'm a passionate front-end developer building modern web apps that solve problems.  
 I love turning ideas into clean, functional interfaces using **React**, **Tailwind CSS**, and **JavaScript**.
